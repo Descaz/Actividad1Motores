@@ -1,0 +1,10 @@
+{
+	"SourceFiles": [
+		"E:\\ProyectosUnreal\\Deliver\\Intermediate\\Source\\Deliver.Build.cs",
+		"E:\\ProyectosUnreal\\Deliver\\Intermediate\\Source\\Deliver.Target.cs",
+		"E:\\ProyectosUnreal\\Deliver\\Intermediate\\Source\\DeliverClient.Target.cs",
+		"E:\\ProyectosUnreal\\Deliver\\Intermediate\\Source\\DeliverEditor.Target.cs",
+		"E:\\ProyectosUnreal\\Deliver\\Intermediate\\Source\\DeliverServer.Target.cs"
+	],
+	"EngineVersion": "5.8.4"
+}
